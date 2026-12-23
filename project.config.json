@@ -1,0 +1,18 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "pasture-hoof-master",
+  "description": "牧场修蹄大师 - 抖音小站竖屏分层打薄多结局解压养成小游戏",
+  "appid": "tt0000000000000000",
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "game",
+  "doubridge": {
+    "entry": "game.js",
+    "orientation": "portrait",
+    "renderMode": "canvas2d"
+  }
+}
